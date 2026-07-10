@@ -1,5 +1,5 @@
 ## About me
-- School: Hokkaido University of Sience
+- School: Hokkaido University of Science
 - Year-Old: 21
 - Birth: 2005.04.28
 ## Skills
