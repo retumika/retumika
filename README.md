@@ -1,16 +1,16 @@
-## Hi there 👋
+## About me
+- School: Hokkaido University of Sience
+- Year-Old: 21
+- Birth: 2005.04.28
+## Skills
 
-<!--
-**retumika/retumika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![My Skills](https://skillicons.dev/icons?i=c,cpp,cs,js,html,css&perline=6)](https://skillicons.dev)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Language
+- Japanese
+- English
+- Chinese
+## Qualifications
+- 基本情報技術者試験
+- 普通自動車第一種運転免許
+- 漢語水平考試4級
